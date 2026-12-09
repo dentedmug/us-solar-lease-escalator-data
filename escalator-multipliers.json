@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "source": "https://solarleaseaudit.com/",
+  "notes": "Multipliers represent ratio of Year-N payment to Year-1 payment and total cumulative payments over 20 or 25 years per $100/mo Year-1 payment.",
+  "escalators": [
+    { "annual_rate_pct": 0.0, "year_20_ratio": 1.0, "year_25_ratio": 1.0, "total_25yr_per_100_mo": 30000 },
+    { "annual_rate_pct": 1.9, "year_20_ratio": 1.43, "year_25_ratio": 1.57, "total_25yr_per_100_mo": 37912 },
+    { "annual_rate_pct": 2.9, "year_20_ratio": 1.72, "year_25_ratio": 1.99, "total_25yr_per_100_mo": 43188 },
+    { "annual_rate_pct": 3.5, "year_20_ratio": 1.92, "year_25_ratio": 2.28, "total_25yr_per_100_mo": 46740 },
+    { "annual_rate_pct": 3.9, "year_20_ratio": 2.07, "year_25_ratio": 2.50, "total_25yr_per_100_mo": 49312 }
+  ]
+}
